@@ -1,0 +1,12 @@
+# ninja log v6
+11	653	7826416524620862	CMakeFiles/actividad_en_clase.dir/main.cpp.obj	4cafa52a6c20ff07
+4	895	7826417745983109	build.ninja	c659bc99479b6e64
+103	602	7826417748519872	CMakeFiles/actividad_en_clase.dir/Producto.cpp.obj	97cd9bea1b449978
+115	735	7826417748641761	CMakeFiles/actividad_en_clase.dir/Venta.cpp.obj	5350cac42f3264aa
+110	766	7826417748591732	CMakeFiles/actividad_en_clase.dir/Cliente.cpp.obj	965e1efcd407fea7
+49	758	7826419182500227	CMakeFiles/actividad_en_clase.dir/main.cpp.obj	4cafa52a6c20ff07
+77	793	7826419182775707	CMakeFiles/actividad_en_clase.dir/Cliente.cpp.obj	965e1efcd407fea7
+62	839	7826419182620331	CMakeFiles/actividad_en_clase.dir/Tienda.cpp.obj	135cdc0a92365376
+59	639	7826420964250518	CMakeFiles/actividad_en_clase.dir/Producto.cpp.obj	97cd9bea1b449978
+72	737	7826420964371516	CMakeFiles/actividad_en_clase.dir/Venta.cpp.obj	5350cac42f3264aa
+737	1112	7826420971017389	actividad_en_clase.exe	a206354ca791a926
